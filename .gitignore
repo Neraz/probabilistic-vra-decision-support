@@ -48,3 +48,34 @@ po/*~
 
 # RStudio Connect folder
 rsconnect/
+
+
+# Generated outputs and intermediate results
+Output/
+output/
+outputs/
+
+# Compiled Stan models and build files
+*.exe
+*.o
+*.obj
+*.hpp
+*.d
+
+# Python temporary files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Temporary and system files
+.DS_Store
+Thumbs.db
+~$*
+*.tmp
+
+# Restricted empirical datasets
+Empirical_Applications/Data/*
+!Empirical_Applications/Data/README.md
+
+# Empirical intermediate outputs and fitted models
+Empirical_Applications/Output/

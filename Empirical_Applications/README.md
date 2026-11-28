@@ -74,7 +74,7 @@ The first two scripts require the original empirical datasets and use the Bayesi
 
 
 
-Intermediate results are saved in the Output folder, which is excluded from version control. Selected figures and summary tables may be provided in the Results folder.
+Intermediate results are saved in the Output folder, which is excluded from version control. Selected figures and summary tables supporting the empirical applications are provided in the Results folder.
 
 
 
